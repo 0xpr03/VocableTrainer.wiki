@@ -1,2 +1,3 @@
 - java JRE 7 minimal, 8 upwards at best
 - read/write permission to your documents folder
+- Linux/Mac/Window
